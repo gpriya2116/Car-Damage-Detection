@@ -35,3 +35,11 @@ tempCodeRunnerFile.py
 
 # Generated output folders
 outputs/
+# YOLO prediction and validation results
+/runs/classify/predict*/
+/runs/classify/val*/
+# Training dataset
+/training/
+
+# Pretrained model weights
+/yolov8n-cls.pt

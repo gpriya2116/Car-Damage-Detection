@@ -20,6 +20,8 @@ from ultralytics import YOLO
 BASE_DIR = Path(__file__).resolve().parent
 
 # Model file location
+
+# Model file location
 MODEL_PATH = (
     BASE_DIR
     / "runs"
@@ -30,9 +32,11 @@ MODEL_PATH = (
     / "best.pt"
 )
 
+
 # Load trained model
 if MODEL_PATH.exists():
     model = YOLO(str(MODEL_PATH))
+    st.success("AI Model loaded successfully!")
 else:
     st.error(f"Trained model not found: {MODEL_PATH}")
     st.stop()
