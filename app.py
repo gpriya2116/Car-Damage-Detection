@@ -12,8 +12,14 @@ import io
 # PROJECT CONFIGURATION
 # -----------------------------------
 
+
+from pathlib import Path
+from ultralytics import YOLO
+
+# Get project directory
 BASE_DIR = Path(__file__).resolve().parent
 
+# Model file location
 MODEL_PATH = (
     BASE_DIR
     / "runs"
@@ -23,6 +29,15 @@ MODEL_PATH = (
     / "weights"
     / "best.pt"
 )
+
+# Load trained model
+if MODEL_PATH.exists():
+    model = YOLO(str(MODEL_PATH))
+else:
+    st.error(f"Trained model not found: {MODEL_PATH}")
+    st.stop()
+
+
 
 # -----------------------------------
 # PAGE CONFIGURATION
