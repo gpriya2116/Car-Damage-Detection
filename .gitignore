@@ -1,0 +1,49 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Cache files
+*.cache
+.cache/
+
+# Dataset files (keep code repository lightweight)
+
+# Training runs and temporary outputs
+runs/
+*.log
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+# Python virtual environment
+.venv/
+
+# Dataset images
+data/
+dataset/
+test_images/
+
+# Model weights
+*.pt
+
+# Training outputs
+runs/
+outputs/
+# Dataset folders
+data/
+dataset/
+test_images/
+
+# Model weights
+*.pt
+
+# Training outputs
+outputs/
+runs/
+
+# Virtual environment
+.venv/
+venv/
+/training/

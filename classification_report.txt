@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+   00-damage       0.96      0.94      0.95       234
+    01-whole       0.94      0.96      0.95       226
+
+    accuracy                           0.95       460
+   macro avg       0.95      0.95      0.95       460
+weighted avg       0.95      0.95      0.95       460
